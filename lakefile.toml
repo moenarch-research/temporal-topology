@@ -1,0 +1,26 @@
+name = "TemporalTopology"
+version = "0.1.0"
+description = "Change, limits and instants on ordered time lines"
+keywords = ["topology", "order", "time", "supertasks"]
+homepage = "https://github.com/moenarch-research/temporal-topology"
+license = "Apache-2.0"
+licenseFiles = ["LICENSE"]
+defaultTargets = ["TemporalTopology"]
+testDriver = "TemporalTopologyTest"
+lintDriver = "batteries/runLinter"
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "TemporalTopology"
+
+[[lean_lib]]
+name = "TemporalTopologyTest"
+globs = ["TemporalTopologyTest.+"]
