@@ -4,6 +4,8 @@
 
 Change, limits and instants on ordered time lines, in Lean 4 on top of Mathlib.
 
+**[Tour with examples](https://moenarch-research.github.io/temporal-topology/)** · [all definitions and theorems](https://moenarch-research.github.io/temporal-topology/reference/)
+
 ## Contents
 
 | Module | What it covers |
@@ -52,6 +54,15 @@ The theorems say what follows from the order and the topology of time. They do n
 Cantor’s theorem on countable dense orders is taken from Mathlib. The theorem on the order type of the real numbers assumes a connected and separable time line without a first and a last instant.
 
 Not covered: relativistic time, branching time, interval orders and other logics of intervals, and histories that are only measurable.
+
+## Related work
+
+* Mathlib has most of the tools: connected orders, suprema, Cantor’s theorem on countable dense orders, and the completion of an order by its cuts in `Mathlib.Order.Completion`. This library adds statements about changes and their boundary instants.
+* [julia3claude](https://github.com/irreducible-mystery/julia3claude) has a collection of paradoxes in Lean 4 without Mathlib. It treats Thomson’s lamp by partial sums that alternate between 0 and 1. There is no time line and no state at the end.
+* [qbd-portal](https://github.com/braiddynamics/qbd-portal) proves that infinitely many steps do not fit into a bounded interval of real time if each of them takes at least a fixed time. Here the steps become shorter and shorter.
+* [formal-logos](https://github.com/moritzbrantner/formal-logos), by the author of this library, has models of supertasks in its part on causation: stages numbered by the natural numbers, with one limit stage after them.
+
+We searched GitHub for Lean projects on supertasks, Thomson’s lamp, the paradoxes of Zeno and Benardete, and the topology of time, and found no other library about them.
 
 ## Checks
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 190" width="680" height="190" role="img" aria-label="The lamp is on and off in steps that become shorter and shorter towards one minute">
+<text x="18" y="65">on</text><text x="18" y="135">off</text>
+<path d="M40 160H650" stroke="var(--line)" stroke-width="1.5" fill="none"/>
+<path d="M40.0 60H320.0" stroke="var(--mark)" stroke-width="5" fill="none"/>
+<path d="M320.0 130H460.0" stroke="var(--soft)" stroke-width="5" fill="none"/>
+<path d="M320.0 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M460.0 60H530.0" stroke="var(--mark)" stroke-width="5" fill="none"/>
+<path d="M460.0 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M530.0 130H565.0" stroke="var(--soft)" stroke-width="5" fill="none"/>
+<path d="M530.0 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M565.0 60H582.5" stroke="var(--mark)" stroke-width="5" fill="none"/>
+<path d="M565.0 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M582.5 130H591.2" stroke="var(--soft)" stroke-width="5" fill="none"/>
+<path d="M582.5 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M591.2 60H595.6" stroke="var(--mark)" stroke-width="5" fill="none"/>
+<path d="M591.2 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M595.6 130H597.8" stroke="var(--soft)" stroke-width="5" fill="none"/>
+<path d="M595.6 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M597.8 60H598.9" stroke="var(--mark)" stroke-width="5" fill="none"/>
+<path d="M597.8 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M598.9 130H599.5" stroke="var(--soft)" stroke-width="5" fill="none"/>
+<path d="M598.9 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M599.5 60H599.7" stroke="var(--mark)" stroke-width="5" fill="none"/>
+<path d="M599.5 60V130" stroke="var(--line)" stroke-width="1.2" fill="none"/>
+<path d="M600.0 40V165" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<text x="600.0" y="28" style="fill:var(--accent)">?</text>
+<text x="40.0" y="181" style="font-size:14px;fill:var(--soft)">0</text>
+<text x="320.0" y="181" style="font-size:14px;fill:var(--soft)">1/2</text>
+<text x="460.0" y="181" style="font-size:14px;fill:var(--soft)">3/4</text>
+<text x="530.0" y="181" style="font-size:14px;fill:var(--soft)">7/8</text>
+<text x="618.0" y="181" style="font-size:14px;fill:var(--soft)">1 minute</text>
+</svg>

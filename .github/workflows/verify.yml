@@ -1,10 +1,11 @@
 name: Verify
 
 # Replays the library, with everything it uses from Lean and Mathlib, through Lean's kernel and
-# the independent proof checkers that ship with Lean. Slow, so it does not run on every pull request.
+# the independent proof checkers that ship with Lean. Slow, so it runs only when the library or its dependencies change.
 on:
   push:
     branches: [main]
+    paths: ["**.lean", "!*Test/**", lean-toolchain, lake-manifest.json]
   pull_request:
     paths: [lean-toolchain, lake-manifest.json, .github/workflows/verify.yml]
   workflow_dispatch:

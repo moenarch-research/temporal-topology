@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" width="620" height="330" role="img" aria-label="Four ways in which rest can end and motion begin">
+<g><text x="150" y="24">rest</text><text x="470" y="24">motion</text></g>
+<path d="M30 60H303" stroke="var(--soft)" stroke-width="4" fill="none"/><path d="M317 60H590" stroke="var(--accent)" stroke-width="4" fill="none"/>
+<circle cx="310" cy="60" r="8" fill="var(--soft)"/>
+<text x="310" y="91" style="font-size:14.5px;fill:var(--accent)">a last instant of rest, no first instant of motion</text>
+<path d="M30 134H303" stroke="var(--soft)" stroke-width="4" fill="none"/><path d="M317 134H590" stroke="var(--accent)" stroke-width="4" fill="none"/>
+<circle cx="310" cy="134" r="8" fill="var(--accent)"/>
+<text x="310" y="165" style="font-size:14.5px;fill:var(--accent)">no last instant of rest, a first instant of motion</text>
+<path d="M30 208H289" stroke="var(--soft)" stroke-width="4" fill="none"/><path d="M331 208H590" stroke="var(--accent)" stroke-width="4" fill="none"/>
+<circle cx="296" cy="208" r="8" fill="var(--soft)" stroke="var(--soft)" stroke-width="2.5"/>
+<circle cx="324" cy="208" r="8" fill="var(--accent)" stroke="var(--accent)" stroke-width="2.5"/>
+<text x="310" y="239" style="font-size:14.5px;fill:var(--soft)">both: then no instant may lie between them</text>
+<path d="M30 282H289" stroke="var(--soft)" stroke-width="4" fill="none"/><path d="M331 282H590" stroke="var(--accent)" stroke-width="4" fill="none"/>
+<circle cx="296" cy="282" r="8" fill="var(--paper)" stroke="var(--soft)" stroke-width="2.5"/>
+<circle cx="324" cy="282" r="8" fill="var(--paper)" stroke="var(--accent)" stroke-width="2.5"/>
+<text x="310" y="313" style="font-size:14.5px;fill:var(--soft)">neither: then there is a hole at noon</text>
+</svg>
